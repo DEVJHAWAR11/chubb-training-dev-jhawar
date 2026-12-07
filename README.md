@@ -4,7 +4,7 @@ Files and tasks from my training sessions, organised by date.
 
 | Folder | Contents |
 | --- | --- |
-| Dec-07th | C# practice programs, RDBMS documentation |
+| Dec-07th | C# practice programs, RDBMS documentation, SQL queries |
 | Dec-08th | To be added |
 | Dec-09th | To be added |
 
