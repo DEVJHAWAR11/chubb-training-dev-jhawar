@@ -1,0 +1,15 @@
+# Chubb Training - Dev Jhawar
+
+Files and tasks from my training sessions, organised by date.
+
+| Folder | Contents |
+| --- | --- |
+| Dec-07th | C# practice programs, RDBMS documentation |
+| Dec-08th | To be added |
+| Dec-09th | To be added |
+
+The C# files are standalone. With .NET 10 or later, run one with:
+
+```
+dotnet run Dec-07th/PremiumCalculator.cs
+```
