@@ -1,0 +1,82 @@
+// MongoDB CRUD - Hands-on Assignment
+// Database: ShoppingDB, Collection: products
+
+// Step 1: Create database and collection
+use ShoppingDB
+db.createCollection("products")
+
+// Step 2: Insert sample data
+db.products.insertMany([
+  { productId: 101, name: "Laptop", category: "Electronics", price: 65000, stock: 15, brand: "Dell", features: ["SSD", "WiFi", "Bluetooth"] },
+  { productId: 102, name: "Smartphone", category: "Electronics", price: 25000, stock: 30, brand: "Samsung", features: ["5G", "Bluetooth", "Touchscreen"] },
+  { productId: 103, name: "Headphones", category: "Electronics", price: 2500, stock: 50, brand: "Sony", features: ["Wireless", "Bluetooth"] },
+  { productId: 104, name: "Office Chair", category: "Furniture", price: 8500, stock: 20, brand: "Featherlite", features: ["Adjustable", "Ergonomic"] },
+  { productId: 105, name: "Study Table", category: "Furniture", price: 12000, stock: 10, brand: "IKEA", features: ["Wooden", "Storage"] },
+  { productId: 106, name: "Running Shoes", category: "Sports", price: 4500, stock: 40, brand: "Nike", features: ["Lightweight", "Waterproof"] },
+  { productId: 107, name: "Cricket Bat", category: "Sports", price: 3500, stock: 25, brand: "MRF", features: ["Wooden", "Lightweight"] },
+  { productId: 108, name: "Smart Watch", category: "Electronics", price: 8000, stock: 35, brand: "Samsung", features: ["Bluetooth", "Waterproof", "Touchscreen"] },
+  { productId: 109, name: "Backpack", category: "Accessories", price: 1800, stock: 60, brand: "Puma", features: ["Waterproof", "Lightweight"] },
+  { productId: 110, name: "Sunglasses", category: "Accessories", price: 3000, stock: 45, brand: "Ray-Ban", features: ["UV Protection", "Lightweight"] }
+])
+
+// Step 3: Exercises
+
+// 1. Create: insert a new product
+db.products.insertOne({ productId: 111, name: "Bluetooth Speaker", category: "Electronics", price: 3200, stock: 25, brand: "JBL", features: ["Bluetooth", "Waterproof"] })
+
+// 2. Retrieve all products
+db.products.find()
+
+// 3. Retrieve the product with productId 105
+db.products.find({ productId: 105 })
+
+// 4. Retrieve all Electronics products
+db.products.find({ category: "Electronics" })
+
+// 5. Products costing more than 10,000
+db.products.find({ price: { $gt: 10000 } })
+
+// 6. Products costing between 3,000 and 15,000
+db.products.find({ price: { $gte: 3000, $lte: 15000 } })
+
+// 7. Electronics products with stock greater than 20
+db.products.find({ category: "Electronics", stock: { $gt: 20 } })
+
+// 8. Products in Sports or Furniture
+db.products.find({ category: { $in: ["Sports", "Furniture"] } })
+
+// 9. Products having Bluetooth as a feature
+db.products.find({ features: "Bluetooth" })
+
+// 10. Show only name, brand and price, without _id
+db.products.find({}, { name: 1, brand: 1, price: 1, _id: 0 })
+
+// 11. Top three most expensive products
+db.products.find().sort({ price: -1 }).limit(3)
+
+// 12. Count Electronics products
+db.products.countDocuments({ category: "Electronics" })
+
+// 13. Change Laptop price to 60,000
+db.products.updateOne({ name: "Laptop" }, { $set: { price: 60000 } })
+
+// 14. Increase Smartphone stock by 10
+db.products.updateOne({ name: "Smartphone" }, { $inc: { stock: 10 } })
+
+// 15. Increase all Furniture prices by 15%
+db.products.updateMany({ category: "Furniture" }, { $mul: { price: 1.15 } })
+
+// 16. Add warranty "2 Years" to all Electronics products
+db.products.updateMany({ category: "Electronics" }, { $set: { warranty: "2 Years" } })
+
+// 17. Add "Noise Cancellation" to Headphones features, no duplicates
+db.products.updateOne({ name: "Headphones" }, { $addToSet: { features: "Noise Cancellation" } })
+
+// 18. Remove "Storage" from Study Table features
+db.products.updateOne({ name: "Study Table" }, { $pull: { features: "Storage" } })
+
+// 19. Delete the product with productId 110
+db.products.deleteOne({ productId: 110 })
+
+// 20. Delete all Sports products
+db.products.deleteMany({ category: "Sports" })
