@@ -6,7 +6,7 @@ Files and tasks from my training sessions, organised by date.
 | --- | --- |
 | Dec-07th | C# practice programs, RDBMS documentation, SQL queries |
 | Dec-08th | MongoDB CRUD queries, SQL normalization exercise |
-| Dec-09th | To be added |
+| Dec-09th | SDLC, Agile and Scrum documentation |
 
 The C# files are standalone. With .NET 10 or later, run one with:
 
