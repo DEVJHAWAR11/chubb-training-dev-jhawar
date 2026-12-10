@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Profile | SecureLife Insurance</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><strong>SecureLife Insurance</strong>
+    <nav aria-label="Profile navigation">
+      <a href="#profile">Profile</a><a href="#policies">Policies</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="profile"><h1>Maya Patel</h1><p>Customer ID: SL-1042</p><p>maya@example.com</p></section>
+    <section id="policies">
+      <h2>Your policies</h2>
+      <table>
+        <thead><tr><th>Policy</th><th>Type</th><th>Annual premium</th></tr></thead>
+        <tbody><tr><td>SL-101</td><td>Life</td><td>$420</td></tr><tr><td>SL-104</td><td>Auto</td><td>$780</td></tr></tbody>
+      </table>
+    </section>
+    <section id="contact">
+      <h2>Contact support</h2>
+      <form>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button>Submit message</button>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+  </main>
+  <script>
+    document.querySelector('form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      document.querySelector('#status').textContent = 'Practice form complete. No message was sent.';
+    });
+  </script>
+</body>
+</html>
