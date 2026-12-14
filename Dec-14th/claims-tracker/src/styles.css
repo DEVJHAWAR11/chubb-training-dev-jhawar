@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eff5f8; color: #183047; font: 1rem/1.5 system-ui, sans-serif; }
+header, main { max-width: 52rem; margin: 1rem auto; padding: 1rem 1.25rem; }
+header { background: #124258; color: white; border-radius: .5rem; }
+main, article { background: white; border-radius: .5rem; }
+article { margin: .75rem 0; padding: .75rem; border: 1px solid #d5e2e8; }
+nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+nav a { color: inherit; }
+nav a.active { font-weight: bold; text-decoration-thickness: .15em; }
+label { display: block; margin: .75rem 0; }
+input, select, textarea, button { font: inherit; padding: .35rem; max-width: 100%; }
+button { background: #124258; color: white; border: 0; border-radius: .25rem; padding-inline: .75rem; }
+button:disabled { opacity: .55; }
+.error { color: #9b2525; }
+li { margin-block: .5rem; }
