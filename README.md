@@ -6,7 +6,11 @@ Files and tasks from my training sessions, organised by date.
 | --- | --- |
 | Dec-07th | C# practice programs, RDBMS documentation, SQL queries |
 | Dec-08th | MongoDB CRUD queries, SQL normalization exercise |
-| Dec-09th | SDLC, Agile and Scrum documentation |
+| Dec-09th | SDLC, Agile and Scrum documentation, SOLID and design patterns (C#) |
+| Dec-10th | HTML and CSS page, JavaScript basics, JSON |
+| Dec-11th | Angular data binding, events and components |
+| Dec-12th | Angular routing, template forms, insurance portal |
+| Dec-14th | Angular services and routing: claims tracker |
 
 The C# files are standalone. With .NET 10 or later, run one with:
 
