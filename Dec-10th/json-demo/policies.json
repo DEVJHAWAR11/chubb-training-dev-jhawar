@@ -1,0 +1,8 @@
+[
+  {"id":"SL-101","name":"Family Life","type":"Life","premium":420},
+  {"id":"SL-102","name":"Starter Home","type":"Home","premium":550},
+  {"id":"SL-103","name":"Term Life","type":"Life","premium":360},
+  {"id":"SL-104","name":"Everyday Auto","type":"Auto","premium":780},
+  {"id":"SL-105","name":"Renters Cover","type":"Home","premium":180},
+  {"id":"SL-106","name":"Weekend Auto","type":"Auto","premium":510}
+]

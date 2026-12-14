@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Policies | SecureLife Insurance</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><strong>SecureLife Insurance</strong><a href="../profile.html">Customer profile</a></header>
+  <main><section>
+    <h1>Policy browser</h1>
+    <label for="type">Filter by policy type</label>
+    <select id="type"><option value="">All types</option></select>
+    <table>
+      <thead><tr><th>ID</th><th>Name</th><th>Type</th><th>Annual premium</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="total" role="status"></p>
+  </section></main>
+  <script id="policy-data" type="application/json">
+    [
+      {"id":"SL-101","name":"Family Life","type":"Life","premium":420},
+      {"id":"SL-102","name":"Starter Home","type":"Home","premium":550},
+      {"id":"SL-103","name":"Term Life","type":"Life","premium":360},
+      {"id":"SL-104","name":"Everyday Auto","type":"Auto","premium":780},
+      {"id":"SL-105","name":"Renters Cover","type":"Home","premium":180},
+      {"id":"SL-106","name":"Weekend Auto","type":"Auto","premium":510}
+    ]
+  </script>
+</body>
+</html>
