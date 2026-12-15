@@ -11,6 +11,7 @@ Files and tasks from my training sessions, organised by date.
 | Dec-11th | Angular data binding, events and components |
 | Dec-12th | Angular routing, template forms, insurance portal |
 | [Dec-14th](Dec-14th/) | Claims tracker, reactive forms, custom validation, and RxJS |
+| [Dec-15th](Dec-15th/) | RxJS streams, operators, and a supply cart |
 
 The C# files are standalone. With .NET 10 or later, run one with:
 
