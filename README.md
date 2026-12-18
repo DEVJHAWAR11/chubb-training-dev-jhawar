@@ -14,6 +14,7 @@ Files and tasks from my training sessions, organised by date.
 | [Dec-15th](Dec-15th/) | RxJS streams, operators, and a supply cart |
 | [Dec-16th](Dec-16th/) | HTTP client, debounced search, and interceptors |
 | [Dec-17th](Dec-17th/) | Content projection, directives, lifecycle hooks, and pipes |
+| [Dec-18th](Dec-18th/) | Child routes, query parameters, lazy loading, guards, and resolvers |
 
 The C# files are standalone. With .NET 10 or later, run one with:
 
