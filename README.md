@@ -16,9 +16,12 @@ Files and tasks from my training sessions, organised by date.
 | [Dec-17th](Dec-17th/) | Content projection, directives, lifecycle hooks, and pipes |
 | [Dec-18th](Dec-18th/) | Child routes, query parameters, lazy loading, guards, and resolvers |
 | [Dec-19th](Dec-19th/) | Help desk, simulated sessions, and role-based routing |
+| [Dec-21st](Dec-21st/) | NgRx store and Angular unit testing |
 
 The C# files are standalone. With .NET 10 or later, run one with:
 
 ```
 dotnet run Dec-07th/PremiumCalculator.cs
 ```
+
+The Angular labs from December 14 onward use original exercises based on the [reference training schedule](https://github.com/Anurag-Chubb-Training-Account/training-repo).
